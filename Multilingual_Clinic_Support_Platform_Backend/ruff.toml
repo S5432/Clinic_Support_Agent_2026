@@ -1,0 +1,7 @@
+# Conservative lint gate for CI: only rules that indicate real bugs
+# (syntax errors, undefined names, invalid comparisons).  Tighten over time.
+target-version = "py312"
+line-length = 100
+
+[lint]
+select = ["E9", "F63", "F7", "F82"]
